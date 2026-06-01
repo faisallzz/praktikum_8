@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mini E-Commerce</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+        <a class="navbar-brand" href="#">MiniShop</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="#produk">Produk</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#checkout">Checkout</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero -->
+<section class="bg-light py-5 text-center">
+    <div class="container">
+        <h1 class="display-4 fw-bold">Selamat Datang di MiniShop</h1>
+        <p class="lead">Belanja mudah, cepat, dan terpercaya.</p>
+        <a href="#produk" class="btn btn-primary btn-lg">
+            Lihat Produk
+        </a>
+    </div>
+</section>
+
+<!-- Alert -->
+<div class="container mt-4">
+    <div class="alert alert-success">
+        🎉 Promo Spesial! Diskon hingga 20% untuk produk pilihan.
+    </div>
+</div>
+
+<!-- Produk -->
+<section id="produk" class="container py-5">
+    <h2 class="text-center mb-4">Produk Unggulan</h2>
+
+    <div class="row g-4">
+
+        <!-- Produk 1 -->
+        <div class="col-md-4">
+            <div class="card h-100 shadow">
+                <img src="https://via.placeholder.com/300x200"
+                        class="card-img-top"
+                        alt="Produk">
+                <div class="card-body">
+                    <h5 class="card-title">
+                        Laptop Gaming
+                        <span class="badge bg-danger">Hot</span>
+                    </h5>
+                    <p class="card-text">
+                        Laptop performa tinggi untuk gaming dan editing.
+                    </p>
+                    <h4 class="text-primary">
+                        Rp 12.000.000
+                    </h4>
+                    <button class="btn btn-success"
+                            data-bs-toggle="modal"
+                            data-bs-target="#beliModal">
+                        Beli
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Produk 2 -->
+        <div class="col-md-4">
+            <div class="card h-100 shadow">
+                <img src="https://via.placeholder.com/300x200"
+                        class="card-img-top"
+                        alt="Produk">
+                <div class="card-body">
+                    <h5 class="card-title">
+                        Smartphone
+                        <span class="badge bg-warning text-dark">Best Seller</span>
+                    </h5>
+                    <p class="card-text">
+                        Smartphone terbaru dengan kamera berkualitas tinggi.
+                    </p>
+                    <h4 class="text-primary">
+                        Rp 4.500.000
+                    </h4>
+                    <button class="btn btn-success"
+                            data-bs-toggle="modal"
+                            data-bs-target="#beliModal">
+                        Beli
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Produk 3 -->
+        <div class="col-md-4">
+            <div class="card h-100 shadow">
+                <img src="https://via.placeholder.com/300x200"
+                        class="card-img-top"
+                        alt="Produk">
+                <div class="card-body">
+                    <h5 class="card-title">
+                        Headset
+                        <span class="badge bg-info">Baru</span>
+                    </h5>
+                    <p class="card-text">
+                        Headset nyaman dengan kualitas suara premium.
+                    </p>
+                    <h4 class="text-primary">
+                        Rp 750.000
+                    </h4>
+                    <button class="btn btn-success"
+                            data-bs-toggle="modal"
+                            data-bs-target="#beliModal">
+                        Beli
+                    </button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- List Group -->
+<section class="container mb-5">
+    <h3 class="mb-3">Keunggulan Kami</h3>
+
+    <ul class="list-group">
+        <li class="list-group-item">✅ Produk Original</li>
+        <li class="list-group-item">🚚 Pengiriman Cepat</li>
+        <li class="list-group-item">💳 Pembayaran Aman</li>
+        <li class="list-group-item">📞 Layanan 24 Jam</li>
+    </ul>
+</section>
+
+<!-- Tabel Order -->
+<section class="container mb-5">
+    <h2 class="mb-3">Daftar Order</h2>
+
+    <table class="table table-bordered table-striped">
+        <thead class="table-dark">
+            <tr>
+                <th>No</th>
+                <th>Produk</th>
+                <th>Jumlah</th>
+                <th>Total</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Laptop Gaming</td>
+                <td>1</td>
+                <td>Rp 12.000.000</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Smartphone</td>
+                <td>2</td>
+                <td>Rp 9.000.000</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Headset</td>
+                <td>1</td>
+                <td>Rp 750.000</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<!-- Form Checkout -->
+<section id="checkout" class="container mb-5">
+    <h2 class="mb-4">Form Checkout</h2>
+
+    <form>
+        <div class="mb-3">
+            <label class="form-label">Nama Lengkap</label>
+            <input type="text" class="form-control">
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control">
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Alamat</label>
+            <textarea class="form-control" rows="3"></textarea>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Pilih Produk</label>
+            <select class="form-select">
+                <option>Laptop Gaming</option>
+                <option>Smartphone</option>
+                <option>Headset</option>
+            </select>
+        </div>
+
+        <button type="submit" class="btn btn-primary">
+            Checkout
+        </button>
+    </form>
+</section>
+
+<!-- Modal -->
+<div class="modal fade" id="beliModal">
+    <div class="modal-dialog">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title">Konfirmasi Pembelian</h5>
+                <button class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+                Apakah Anda yakin ingin membeli produk ini?
+            </div>
+
+            <div class="modal-footer">
+                <button class="btn btn-secondary" data-bs-dismiss="modal">
+                    Batal
+                </button>
+                <button class="btn btn-success">
+                    Ya, Beli
+                </button>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center py-4">
+    <div class="container">
+        <p class="mb-0">
+            © 2026 MiniShop - Tugas Bootstrap 5
+        </p>
+    </div>
+</footer>
+
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
